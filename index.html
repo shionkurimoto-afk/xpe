@@ -5059,8 +5059,9 @@ showPage('home');
     if(!root)return;var doc=root.ownerDocument||root;
     if(root.nodeType===3){var p0=root.parentNode;if(p0)root=p0;else return;}
     var w=doc.createTreeWalker(root,NodeFilter.SHOW_TEXT),n;
-    while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/.test(p.nodeName))continue;
-      var v=n.nodeValue;if(!JP.test(v)){if(XX.length){var y=fixEn(v);if(y!==v){if(n.__faEn!==v)n.__faJa=v;n.__faEn=y;n.nodeValue=y;}}continue;}if(n.__faEn!==v)n.__faJa=v;var x=conv(v);if(x!==v){n.__faEn=x;n.nodeValue=x;}}
+    /* 2026-12-04 前回処理後から値が変わっていない文字は飛ばす（英語表示中の定期見直しが毎回ページ全体を正規表現にかけて 0.2 秒ほど固まっていた） */
+    while(n=w.nextNode()){var v=n.nodeValue;if(n.__faSeen===v)continue;var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/.test(p.nodeName))continue;
+      if(!JP.test(v)){if(XX.length){var y=fixEn(v);if(y!==v){if(n.__faEn!==v)n.__faJa=v;n.__faEn=y;n.nodeValue=y;}}n.__faSeen=n.nodeValue;continue;}if(n.__faEn!==v)n.__faJa=v;var x=conv(v);if(x!==v){n.__faEn=x;n.nodeValue=x;}n.__faSeen=n.nodeValue;}
     var els=root.querySelectorAll?[root].concat([].slice.call(root.querySelectorAll('[title],[aria-label],[alt],[placeholder]'))):[];
     els.forEach(function(e){if(!e.getAttribute)return;ATTR.forEach(function(a){var v=e.getAttribute(a);if(v&&JP.test(v)){var x=conv(v);if(x!==v){e['__faJa_'+a]=v;e.setAttribute(a,x);}}});});
     if(doc.title&&JP.test(doc.title)){doc.__faJaTitle=doc.title;doc.title=conv(doc.title);}
