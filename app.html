@@ -887,7 +887,7 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
             <circle class="xc-fill" data-el="gaugeFill" cx="60" cy="60" r="50"
                     stroke="var(--green)" stroke-dasharray="314.16" stroke-dashoffset="314.16"></circle>
           </svg>
-          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">1.55</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
+          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">1.21</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
         </div>
         <div class="xc-delta-col">
           <span class="xc-winrate" data-el="winrate"></span>
@@ -912,8 +912,8 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
     <div class="xpe-card small" data-xc="B">
       <div class="xc-label" id="xcLabelB">場面B — <b>ダメ押し点</b></div>
       <div class="xc-scoreboard">
-        <span class="xc-min" data-el="tag" data-i18n="xcMinB">89分</span>
-        <span class="xc-score"><span class="xc-digit" data-el="home">4</span><span>–</span><span class="xc-digit" data-el="away">0</span></span>
+        <span class="xc-min" data-el="tag" data-i18n="xcMinB">75分</span>
+        <span class="xc-score"><span class="xc-digit" data-el="home">2</span><span>–</span><span class="xc-digit" data-el="away">0</span></span>
       </div>
       <div class="xc-stage"><div class="xc-flash" data-el="flash" data-i18n="xcFlash">⚽ ゴール！</div></div>
       <div class="xc-gauge-row">
@@ -923,7 +923,7 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
             <circle class="xc-fill" data-el="gaugeFill" cx="60" cy="60" r="50"
                     stroke="var(--muted)" stroke-dasharray="314.16" stroke-dashoffset="314.16"></circle>
           </svg>
-          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">2.97</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
+          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">2.96</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
         </div>
         <div class="xc-delta-col">
           <span class="xc-winrate" data-el="winrate"></span>
@@ -940,7 +940,7 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
         </div>
       </div>
       <div class="xc-caption" data-el="caption" id="xcCaptionB">
-        すでに勝敗が決まった試合の1点は、ほとんど何も動かさない。
+        勝敗がほぼ決まった試合の1点は、ほとんど何も動かさない。
         <span class="xc-sublabel">チームの状況を<u>変化させない</u>ゴール</span>
       </div>
     </div>
@@ -959,13 +959,13 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
 
   var xpeConfigs = {
     A: {
-      home: 1, away: 0, goalSide: 'home', before: 1.55, after: 2.51,
-      beforeProb: {win: 43, draw: 26, lose: 31}, afterProb: {win: 79, draw: 14, lose: 7},
+      home: 1, away: 0, goalSide: 'home', before: 1.21, after: 2.65,
+      beforeProb: {win: 18.7, draw: 64.5, lose: 16.8}, afterProb: {win: 83.2, draw: 14.9, lose: 1.9},
       deltaClass: 'big'
     },
     B: {
-      home: 5, away: 0, goalSide: 'home', before: 2.97, after: 2.99,
-      beforeProb: {win: 99, draw: 0.5, lose: 0.5}, afterProb: {win: 99.5, draw: 0.3, lose: 0.2},
+      home: 3, away: 0, goalSide: 'home', before: 2.96, after: 3.00,
+      beforeProb: {win: 98.1, draw: 1.8, lose: 0.1}, afterProb: {win: 99.9, draw: 0.1, lose: 0.0},
       deltaClass: 'small'
     }
   };
@@ -1296,40 +1296,40 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">合計xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:45.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">10.9656</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:41.2%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">12.333</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / ゴール</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.716</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:61.3%"></div></div><span class="xcmp-viz-val">0.4386</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:67.9%"></div></div><span class="xcmp-viz-val">0.4933</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90分</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:31.3%"></div></div><span class="xcmp-viz-val">0.38946</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:34.8%"></div></div><span class="xcmp-viz-val">0.43803</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">クラッチ数（≥0.80）</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:75%"></div></div><span class="xcmp-viz-val">3</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">4</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:60%"></div></div><span class="xcmp-viz-val">3</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">5</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">xPEランキングのデータに基づく（塩貝は移籍前のエールディヴィジでの出場分）。</p>
 
   <h2>何が読み取れるか</h2>
-  <p>上田は塩貝の3倍以上のゴール数（25G対7G）を、7倍近い出場時間（2,534分対363分）で記録しており、合計xPEも<span class="m-hl">上田が10.9656、塩貝が5.0122</span>と、上田が2倍以上で上回る。得点数・出場時間・合計xPEのすべてで上田が上回る、という素直な結果になっている。</p>
+  <p>上田は塩貝の3倍以上のゴール数（25G対7G）を、7倍近い出場時間（2,534分対363分）で記録しており、合計xPEも<span class="m-hl">上田が12.333、塩貝が5.0835</span>と、上田が2倍以上で上回る。得点数・出場時間・合計xPEのすべてで上田が上回る、という素直な結果になっている。</p>
   <p>ただし、これは母数（ゴール数・出場時間）の差がそのまま効いた結果でもある。合計xPEのような「積み上げ型」の指標は、出場機会が多い選手ほど自然と高くなりやすい。だからこそ、総量だけでなく出場時間あたりの効率も合わせて見る必要がある。</p>
 
   <h2>もう一つの見方 — 90分あたりで見ると評価が逆転する</h2>
-  <p>出場時間あたりの効率で見ると、構図は一変する。塩貝のxPE/90分は<span class="m-hl">1.24269</span>、上田は<span class="m-hl">0.38946</span>——塩貝のほうが3倍以上高い。xPE/ゴールでも塩貝（0.716）が上田（0.4386）を上回る。</p>
+  <p>出場時間あたりの効率で見ると、構図は一変する。塩貝のxPE/90分は<span class="m-hl">1.26037</span>、上田は<span class="m-hl">0.43803</span>——塩貝のほうが3倍近く高い。xPE/ゴールでも塩貝（0.7262）が上田（0.4933）を上回る。</p>
   <p>つまり、シーズンを通じた「総量」では上田が上回るが、ピッチに立った時間・決めたゴール1本あたりの「密度」では塩貝が一貫して上回っている。この2種類の指標は、しばしば逆の順位を示す。</p>
   <p>「80分時点で1点ビハインドの場面で途中投入するならどちらが適任か」という問いは、まさにこの効率面の指標が答えるべき問いであり、合計xPEでは答えられない。「シーズンを通じた総合的な貢献度」なら上田、「限られた出場時間でどれだけ密度高く決定的な仕事をするか」なら塩貝——問いの立て方によって答えが変わる。</p>
 
   <section class="lt-dejong">
   <h2>もう一段掘り下げる — ゴール毎の指標が見落とすもの</h2>
   <p>xPE/ゴールは「決めた1本あたりの重要度」を測る指標だが、大きな弱点がある。「その1本を決めるまでに、どれだけの機会（出場時間）を費やしたか」を無視している点だ。シーズンを通じて2,000分出場した末に決めた劇的な決勝点も、シーズン初出場からわずか15分で決めた劇的な決勝点も、xPE/ゴールとしては同じ「≒2.000」になりうる。しかし直感的には、圧倒的に少ない機会でその1本を決めた後者のほうが「クラッチ」と呼ぶにふさわしい。</p>
-  <p>この弱点は、ルーク・デヨング（Luuk de Jong, セビージャ 19/20シーズン）と塩貝を並べるとよく分かる。デヨングはこのシーズン、合計勝ち点期待値<span class="m-hl">6.2077</span>、xPE/ゴール<span class="m-hl">1.0346</span>を記録——単純比較では塩貝の0.716を上回り、"より高いクラッチ度"に見える。</p>
+  <p>この弱点は、ルーク・デヨング（Luuk de Jong, セビージャ 19/20シーズン）と塩貝を並べるとよく分かる。デヨングはこのシーズン、合計勝ち点期待値<span class="m-hl">6.2077</span>、xPE/ゴール<span class="m-hl">1.0346</span>を記録——単純比較では塩貝の0.7262を上回り、"より高いクラッチ度"に見える。</p>
   <div class="xcmp-viz xcmp-viz-full">
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">出場時間（分）</div>
@@ -1338,22 +1338,22 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">合計xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:80.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:81.9%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">6.2077</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / ゴール</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:69.2%"></div></div><span class="xcmp-viz-val">0.716</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:70.2%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">1.0346</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90分</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.8%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.5%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">デヨングの数値は同モデルによる過去シーズン分析（セビージャ, 19/20, La Liga）に基づく。</p>
-  <p>しかし出場時間を見ると話が変わる。デヨングはこの数値を2,061分かけて積み上げたのに対し、塩貝はわずか363分——デヨングの6分の1未満の出場時間である。90分あたりに換算すると、塩貝<span class="m-hl">1.24269</span>に対しデヨングは<span class="m-hl">0.2711</span>。約4.6倍の差がつき、xPE/ゴールで見えていた順位は完全に逆転する。</p>
+  <p>しかし出場時間を見ると話が変わる。デヨングはこの数値を2,061分かけて積み上げたのに対し、塩貝はわずか363分——デヨングの6分の1未満の出場時間である。90分あたりに換算すると、塩貝<span class="m-hl">1.26037</span>に対しデヨングは<span class="m-hl">0.2711</span>。約4.6倍の差がつき、xPE/ゴールで見えていた順位は完全に逆転する。</p>
   <p>つまり、xPE/ゴールだけを見ると「機会に恵まれなかった選手」が過小評価され、逆に「長く出場して複数の決定的ゴールを積み上げた選手」の"密度"の低さが見えにくくなる。90分あたりの指標に切り替えることで初めて、限られた出場時間の中でどれだけ勝敗を動かしたかという、より公平な比較が可能になる。</p>
   </section>
 
@@ -1380,40 +1380,40 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Total xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:45.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">10.9656</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:41.2%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">12.333</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / Goal</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.716</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:61.3%"></div></div><span class="xcmp-viz-val">0.4386</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:67.9%"></div></div><span class="xcmp-viz-val">0.4933</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:31.3%"></div></div><span class="xcmp-viz-val">0.38946</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:34.8%"></div></div><span class="xcmp-viz-val">0.43803</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Clutch goals (≥0.80)</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:75%"></div></div><span class="xcmp-viz-val">3</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">4</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:60%"></div></div><span class="xcmp-viz-val">3</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">5</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">Based on xPE Rankings data (Shiogai's figures cover his Eredivisie spell before transferring).</p>
 
   <h2>What the totals show</h2>
-  <p>Ueda scored more than three times as many goals as Shiogai (25G vs 7G) across nearly seven times the minutes (2,534' vs 363'), and his total xPE is also higher: <span class="m-hl">10.9656 for Ueda vs 5.0122 for Shiogai</span> — more than double. Ueda leads on goals, minutes and total xPE across the board.</p>
+  <p>Ueda scored more than three times as many goals as Shiogai (25G vs 7G) across nearly seven times the minutes (2,534' vs 363'), and his total xPE is also higher: <span class="m-hl">12.333 for Ueda vs 5.0835 for Shiogai</span> — more than double. Ueda leads on goals, minutes and total xPE across the board.</p>
   <p>But this is partly just the sample size (goals, minutes) doing the work. "Additive" metrics like total xPE naturally climb for players who get more chances to play. That's exactly why the total needs to be read alongside a per-minute efficiency measure.</p>
 
   <h2>A different picture — per 90 minutes, the ranking flips</h2>
-  <p>Looked at per minute played, the picture reverses completely. Shiogai's xPE/90 is <span class="m-hl">1.24269</span>, Ueda's is <span class="m-hl">0.38946</span> — Shiogai's rate is more than three times higher. Shiogai also leads on xPE/goal (0.716 vs 0.4386).</p>
+  <p>Looked at per minute played, the picture reverses completely. Shiogai's xPE/90 is <span class="m-hl">1.26037</span>, Ueda's is <span class="m-hl">0.43803</span> — Shiogai's rate is nearly three times higher. Shiogai also leads on xPE/goal (0.7262 vs 0.4933).</p>
   <p>In other words: over a full season, Ueda comes out ahead on "volume", but Shiogai is consistently ahead on "density" — value produced per minute on the pitch, per goal scored. These two kinds of metric often disagree.</p>
   <p>"Who would you bring on at the 80th minute, one goal down?" is exactly the question the efficiency metrics answer, and total xPE can't. For "overall contribution across the season," it's Ueda; for "how much decisive value per minute of playing time," it's Shiogai — the answer depends on which question you're asking.</p>
 
   <section class="lt-dejong">
   <h2>One layer deeper — what the per-goal metric misses</h2>
   <p>xPE per goal measures how much a single goal was worth, but it has a real blind spot: it ignores how much playing time it took to produce that goal. A decisive late winner scored after 2,000 minutes across a season and the same kind of winner scored 15 minutes into a player's season debut can both show a per-goal value of roughly ≈2.000 — yet intuitively, the latter has a far stronger claim to being called clutch, since it took a fraction of the opportunity to deliver.</p>
-  <p>This blind spot shows up clearly when Shiogai is set against Luuk de Jong's 2019/20 season (Sevilla, La Liga). That season, de Jong posted a total xPE of <span class="m-hl">6.2077</span> and a per-goal value of <span class="m-hl">1.0346</span> — on a simple per-goal basis, that's actually higher than Shiogai's 0.716, making de Jong appear to rate higher on clutch performance.</p>
+  <p>This blind spot shows up clearly when Shiogai is set against Luuk de Jong's 2019/20 season (Sevilla, La Liga). That season, de Jong posted a total xPE of <span class="m-hl">6.2077</span> and a per-goal value of <span class="m-hl">1.0346</span> — on a simple per-goal basis, that's actually higher than Shiogai's 0.7262, making de Jong appear to rate higher on clutch performance.</p>
   <div class="xcmp-viz xcmp-viz-full">
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Minutes played</div>
@@ -1422,22 +1422,22 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Total xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:80.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:81.9%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">6.2077</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / Goal</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:69.2%"></div></div><span class="xcmp-viz-val">0.716</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:70.2%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">1.0346</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.8%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.5%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">De Jong's figures are from a past-season analysis using the same model (Sevilla, 19/20, La Liga).</p>
-  <p>But minutes tell a different story. De Jong needed 2,061 minutes to build that total; Shiogai needed just 363 — under a sixth of the playing time. Converted to a per-90 basis, Shiogai's <span class="m-hl">1.24269</span> dwarfs de Jong's <span class="m-hl">0.2711</span>, a roughly 4.6x gap, and the ranking seen in xPE/goal flips completely.</p>
+  <p>But minutes tell a different story. De Jong needed 2,061 minutes to build that total; Shiogai needed just 363 — under a sixth of the playing time. Converted to a per-90 basis, Shiogai's <span class="m-hl">1.26037</span> dwarfs de Jong's <span class="m-hl">0.2711</span>, a roughly 4.6x gap, and the ranking seen in xPE/goal flips completely.</p>
   <p>In short, per-goal alone can undersell a player who simply wasn't given many chances, while masking just how "dense" a heavily-used player's decisive contributions really are. Only once minutes enter the picture — via per-90 — does the comparison become fair.</p>
   </section>
 
@@ -1470,74 +1470,74 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
       <div class="mx-mini-club">vs Wolves GW15</div>
       <div class="mx-mini-min">44分得点</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.8474</span><div class="mx-mini-bar" style="height:28.2%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.8376</span><div class="mx-mini-bar" style="height:61.3%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.4447</span><div class="mx-mini-bar" style="height:14.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.3319</span><div class="mx-mini-bar" style="height:44.4%"></div></div>
       </div>
       <div class="mx-mini-score">2-1 → <b>2-2</b></div>
-      <div class="mx-mini-delta">+0.99020</div>
+      <div class="mx-mini-delta">+0.8872</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Arsenal GW18</div>
       <div class="mx-mini-min">65分得点</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.004</span><div class="mx-mini-bar" style="height:0.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.04</span><div class="mx-mini-bar" style="height:1.3%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0042</span><div class="mx-mini-bar" style="height:0.1%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0391</span><div class="mx-mini-bar" style="height:1.3%"></div></div>
       </div>
       <div class="mx-mini-score">0-3 → <b>1-3</b></div>
-      <div class="mx-mini-delta">+0.03592</div>
+      <div class="mx-mini-delta">+0.0349</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Everton GW19</div>
       <div class="mx-mini-min">14分得点</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.7283</span><div class="mx-mini-bar" style="height:57.6%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.4233</span><div class="mx-mini-bar" style="height:80.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.5014</span><div class="mx-mini-bar" style="height:50.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.2848</span><div class="mx-mini-bar" style="height:76.2%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+0.69498</div>
-    </div>
-    <div class="mx-mini">
-      <div class="mx-mini-club">vs Brentford GW29</div>
-      <div class="mx-mini-min">21分得点</div>
-      <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.8924</span><div class="mx-mini-bar" style="height:29.7%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.5903</span><div class="mx-mini-bar" style="height:53.0%"></div></div>
-      </div>
-      <div class="mx-mini-score">0-1 → <b>1-1</b></div>
-      <div class="mx-mini-delta">+1.0151</div>
+      <div class="mx-mini-delta">+0.7834</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Leicester GW21</div>
       <div class="mx-mini-min">27分得点</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.818</span><div class="mx-mini-bar" style="height:60.6%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.4193</span><div class="mx-mini-bar" style="height:80.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.3128</span><div class="mx-mini-bar" style="height:43.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.1365</span><div class="mx-mini-bar" style="height:71.2%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+0.60130</div>
+      <div class="mx-mini-delta">+0.8237</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Bournemouth GW22</div>
       <div class="mx-mini-min">87分得点</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.1108</span><div class="mx-mini-bar" style="height:37.0%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9372</span><div class="mx-mini-bar" style="height:97.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0918</span><div class="mx-mini-bar" style="height:36.4%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9426</span><div class="mx-mini-bar" style="height:98.1%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>1-0</b></div>
-      <div class="mx-mini-delta">+1.82644</div>
+      <div class="mx-mini-delta">+1.8508</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs West Ham GW26</div>
       <div class="mx-mini-min">69分得点</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9731</span><div class="mx-mini-bar" style="height:99.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9981737</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9665</span><div class="mx-mini-bar" style="height:98.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9975</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
       </div>
       <div class="mx-mini-score">2-0 → <b>3-0</b></div>
-      <div class="mx-mini-delta">+0.02507</div>
+      <div class="mx-mini-delta">+0.0310</div>
+    </div>
+    <div class="mx-mini">
+      <div class="mx-mini-club">vs Brentford GW29</div>
+      <div class="mx-mini-min">21分得点</div>
+      <div class="mx-mini-bars">
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.7423</span><div class="mx-mini-bar" style="height:24.7%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.4809</span><div class="mx-mini-bar" style="height:49.4%"></div></div>
+      </div>
+      <div class="mx-mini-score">0-1 → <b>1-1</b></div>
+      <div class="mx-mini-delta">+0.7386</div>
     </div>
   </div>
-  <p style="font-size:12px;color:var(--muted)">数値は各ゴール直前・直後の勝ち点期待値（xP）。Arsenal戦（0-3→1-3）のように、すでに大勢が決した試合では上げ幅がほぼゼロになる一方、Bournemouth戦（87分・0-0→1-0）のように終盤の均衡を破るゴールは+1.82644と最大級の値を記録している——「同じゴール数」の中身が状況によって大きく異なることが、7試合だけでも見て取れる。</p>
+  <p style="font-size:12px;color:var(--muted)">数値は各ゴール直前・直後の勝ち点期待値（xP）。下の「全ゴールをアニメーションで見る」と同じ計算（プレミアリーグのモデル、チームの強さは試合時点の成績）。Arsenal戦（0-3→1-3）のように、すでに大勢が決した試合では上げ幅がほぼゼロ（+0.0349）になる一方、Bournemouth戦（87分・0-0→1-0）のように終盤の均衡を破るゴールは+1.8508と最大級の値を記録している——「同じゴール数」の中身が状況によって大きく異なることが、7試合だけでも見て取れる。</p>
 
   <h2>三笘薫 — 24/25シーズン・実際のゴール10本</h2>
   <div class="mx-strip">
@@ -1545,104 +1545,104 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
       <div class="mx-mini-club">vs Everton GW1</div>
       <div class="mx-mini-min">25分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.408</span><div class="mx-mini-bar" style="height:46.9%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.208</span><div class="mx-mini-bar" style="height:73.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.2699</span><div class="mx-mini-bar" style="height:42.3%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.1319</span><div class="mx-mini-bar" style="height:71.1%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+0.801</div>
+      <div class="mx-mini-delta">+0.8620</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Bournemouth GW12</div>
-      <div class="mx-mini-min">87分</div>
+      <div class="mx-mini-min">49分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.876</span><div class="mx-mini-bar" style="height:95.9%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.996</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.1316</span><div class="mx-mini-bar" style="height:71.1%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.7299</span><div class="mx-mini-bar" style="height:91.0%"></div></div>
       </div>
       <div class="mx-mini-score">0-1 → <b>0-2</b></div>
-      <div class="mx-mini-delta">+0.120</div>
+      <div class="mx-mini-delta">+0.5983</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Southampton GW13</div>
       <div class="mx-mini-min">29分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.072</span><div class="mx-mini-bar" style="height:69.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.701</span><div class="mx-mini-bar" style="height:90.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.9475</span><div class="mx-mini-bar" style="height:64.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.6517</span><div class="mx-mini-bar" style="height:88.4%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>1-0</b></div>
-      <div class="mx-mini-delta">+0.629</div>
+      <div class="mx-mini-delta">+0.7042</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Ipswich GW21</div>
       <div class="mx-mini-min">59分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.469</span><div class="mx-mini-bar" style="height:49.0%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.539</span><div class="mx-mini-bar" style="height:84.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.3543</span><div class="mx-mini-bar" style="height:45.1%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.4950</span><div class="mx-mini-bar" style="height:83.2%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+1.070</div>
+      <div class="mx-mini-delta">+1.1407</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Man United GW22</div>
       <div class="mx-mini-min">60分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.136</span><div class="mx-mini-bar" style="height:37.9%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.231</span><div class="mx-mini-bar" style="height:74.4%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.1098</span><div class="mx-mini-bar" style="height:37.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.2825</span><div class="mx-mini-bar" style="height:76.1%"></div></div>
       </div>
       <div class="mx-mini-score">1-1 → <b>1-2</b></div>
-      <div class="mx-mini-delta">+1.095</div>
+      <div class="mx-mini-delta">+1.1727</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Chelsea GW25</div>
       <div class="mx-mini-min">27分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.822</span><div class="mx-mini-bar" style="height:27.4%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.496</span><div class="mx-mini-bar" style="height:49.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0408</span><div class="mx-mini-bar" style="height:34.7%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.8160</span><div class="mx-mini-bar" style="height:60.5%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>1-0</b></div>
-      <div class="mx-mini-delta">+0.675</div>
+      <div class="mx-mini-delta">+0.7752</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Southampton GW26</div>
       <div class="mx-mini-min">71分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.974</span><div class="mx-mini-bar" style="height:99.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.998</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9647</span><div class="mx-mini-bar" style="height:98.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9974</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
       </div>
       <div class="mx-mini-score">0-2 → <b>0-3</b></div>
-      <div class="mx-mini-delta">+0.024</div>
+      <div class="mx-mini-delta">+0.0327</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Brentford GW33</div>
       <div class="mx-mini-min">81分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.010</span><div class="mx-mini-bar" style="height:0.3%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.139</span><div class="mx-mini-bar" style="height:4.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0071</span><div class="mx-mini-bar" style="height:0.2%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.1156</span><div class="mx-mini-bar" style="height:3.9%"></div></div>
       </div>
       <div class="mx-mini-score">3-1 → <b>3-2</b></div>
-      <div class="mx-mini-delta">+0.128</div>
+      <div class="mx-mini-delta">+0.1085</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs West Ham GW34</div>
       <div class="mx-mini-min">89分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.024</span><div class="mx-mini-bar" style="height:0.8%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.031</span><div class="mx-mini-bar" style="height:34.4%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0205</span><div class="mx-mini-bar" style="height:0.7%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0270</span><div class="mx-mini-bar" style="height:34.2%"></div></div>
       </div>
       <div class="mx-mini-score">1-2 → <b>2-2</b></div>
-      <div class="mx-mini-delta">+1.007</div>
+      <div class="mx-mini-delta">+1.0065</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Liverpool GW37</div>
       <div class="mx-mini-min">69分</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.212</span><div class="mx-mini-bar" style="height:7.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.931</span><div class="mx-mini-bar" style="height:31.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.2360</span><div class="mx-mini-bar" style="height:7.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0527</span><div class="mx-mini-bar" style="height:35.1%"></div></div>
       </div>
       <div class="mx-mini-score">1-2 → <b>2-2</b></div>
-      <div class="mx-mini-delta">+0.719</div>
+      <div class="mx-mini-delta">+0.8167</div>
     </div>
   </div>
-  <p style="font-size:12px;color:var(--muted)">Brentford戦（81分・3-1→3-2）のようにすでに大勢が決した終盤の一点は+0.128にとどまる一方、Ipswich戦（59分）やMan United戦（60分）のように均衡を破る、あるいはビハインドを追いつくゴールは+1.08前後と最大級の値を記録しており、値の幅は22/23シーズンと同様に大きい。</p>
+  <p style="font-size:12px;color:var(--muted)">Brentford戦（81分・3-1→3-2）のようにすでに大勢が決した終盤の一点は+0.1085にとどまる一方、Ipswich戦（59分・0-0→0-1）やMan United戦（60分・1-1→1-2）のように均衡を破るゴールは+1.1407・+1.1727と最大級の値を記録しており、値の幅は22/23シーズンと同様に大きい。</p>
   <div style="text-align:center;margin:26px 0 8px">
     <button type="button" class="cta gold" style="font-size:12.5px;padding:10px 22px" onclick="window.__glShowAll&amp;&amp;window.__glShowAll()">→ 全23ゴールをアニメーションで見る</button>
   </div>
@@ -1654,38 +1654,38 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   <div class="xcmp-viz xcmp-viz-full">
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">出場時間（分）</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">2,608分</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:74.9%"></div></div><span class="xcmp-viz-val">1,953分</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:81.4%"></div></div><span class="xcmp-viz-val">2,122分</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">2,610分</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:81.3%"></div></div><span class="xcmp-viz-val">2,122分</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:74.9%"></div></div><span class="xcmp-viz-val">1,954分</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">合計xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:74%"></div></div><span class="xcmp-viz-val">6.7178</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:90.3%"></div></div><span class="xcmp-viz-val">8.2003</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">9.0810</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:68.4%"></div></div><span class="xcmp-viz-val">6.9264</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:85.4%"></div></div><span class="xcmp-viz-val">8.6531</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">10.1301</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / ゴール</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:74%"></div></div><span class="xcmp-viz-val">0.6718</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:90.3%"></div></div><span class="xcmp-viz-val">0.8200</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">0.9081</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:68.4%"></div></div><span class="xcmp-viz-val">0.6926</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:85.4%"></div></div><span class="xcmp-viz-val">0.8653</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">1.0130</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90分</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:55.4%"></div></div><span class="xcmp-viz-val">0.23173</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:83.1%"></div></div><span class="xcmp-viz-val">0.34796</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">0.41848</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">三笘薫</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:51.2%"></div></div><span class="xcmp-viz-val">0.23884</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:78.7%"></div></div><span class="xcmp-viz-val">0.36700</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">0.46659</span></div>
     </div>
   </div>
-  <p style="font-size:12px;color:var(--muted)">xPEランキングのデータに基づく。三笘のゴールはすべてオープンプレー、Welbeckは10ゴール中5点、João Pedroは10ゴール中1点がPK。</p>
+  <p style="font-size:12px;color:var(--muted)">xPEランキングのデータに基づく。三笘のゴールはすべてオープンプレー、Welbeckは10ゴール中1点、João Pedroは10ゴール中5点がPK。</p>
 
-  <h2>同じ10ゴールでも、価値は最大23%差がつく</h2>
-  <p>3人とも同じ10ゴールを記録しながら、合計xPEは<span class="m-hl">三笘6.7178、Welbeck 8.2003、João Pedro 9.0810</span>と、João Pedroが三笘より約35%高い。出場時間も三笘が最長（2,608分）である以上、これは「多く出た割に、決めたゴールの価値が相対的に軽かった」ことを意味する。xPE/90でも三笘は0.23173でトリオ最下位、João Pedroの半分強にとどまる。</p>
-  <p>ただし内訳を見る必要がある。Welbeckの10ゴールのうち5点、João Pedroの10ゴールのうち1点はPK——ペナルティキックはほぼ確実に決まり、かつ得点が入る場面自体が「相手のファウルで得た有利な状況」であることが多く、オープンプレーのゴールと同列には扱いにくい。三笘の10ゴールはすべてオープンプレーであることを踏まえると、単純な数値差ほど三笘が見劣りするとは言い切れない。</p>
+  <h2>同じ10ゴールでも、価値には約1.5倍の差がつく</h2>
+  <p>3人とも同じ10ゴールを記録しながら、合計xPEは<span class="m-hl">三笘6.9264、Welbeck 8.6531、João Pedro 10.1301</span>と、João Pedroが三笘より約46%高い。出場時間も三笘が最長（2,610分）である以上、これは「多く出た割に、決めたゴールの価値が相対的に軽かった」ことを意味する。xPE/90でも三笘は0.23884でトリオ最下位、João Pedroの半分強にとどまる。</p>
+  <p>ただし内訳を見る必要がある。Welbeckの10ゴールのうち1点、João Pedroの10ゴールのうち5点はPK——ペナルティキックはほぼ確実に決まり、かつ得点が入る場面自体が「相手のファウルで得た有利な状況」であることが多く、オープンプレーのゴールと同列には扱いにくい。João PedroのPK5本だけで合計xPEの約半分（5.0874）を占める。三笘の10ゴールはすべてオープンプレーであることを踏まえると、単純な数値差ほど三笘が見劣りするとは言い切れない。</p>
 
   <h2>三笘自身の推移 — 22/23から24/25へ</h2>
-  <p>三笘は22/23シーズン（プレミアリーグ初年度）の時点で合計xPE 4.7511、ゴール毎0.6787を記録しており、7ゴール中5ゴールが試合の勝敗に影響を与える「試合状況を変えるゴール」だった。24/25でもこの傾向は続き、10ゴール中7ゴールが同様の性質を持つ——つまり2シーズンにわたって「決定的な場面で決める」比率はほぼ変わっていない。</p>
-  <p>一方で合計xPEは4.7511→6.7178、ゴール毎の値も0.6787→0.6718とほぼ横ばいで、出場時間・ゴール数が増えた分だけ総量が伸びた形になっている。「質」を落とさずに「量」を積み上げてきた、という見方ができる。</p>
+  <p>上のゴール一覧と同じ計算で見ると、三笘は22/23シーズン（プレミアリーグ初年度）の時点で合計xPE 5.1496、ゴール毎0.7357を記録しており、7ゴール中5ゴールが試合の勝敗に影響を与える「試合状況を変えるゴール」だった。24/25でもこの傾向は続き、10ゴール中7ゴールが同様の性質を持つ——つまり2シーズンにわたって「決定的な場面で決める」比率はほぼ変わっていない。</p>
+  <p>一方で合計xPEは5.1496→7.2175、ゴール毎の値も0.7357→0.7218とほぼ横ばいで、出場時間・ゴール数が増えた分だけ総量が伸びた形になっている。「質」を落とさずに「量」を積み上げてきた、という見方ができる。なお、xPEランキングの24/25の値（6.9264）とは一致しない。ランキングはチームの強さをシーズン通算のホーム・アウェイ別成績で置き、ゴール一覧は試合時点の成績で置くため。</p>
 
   <h2>解釈上の注意</h2>
   <ul class="m-list">
@@ -1704,74 +1704,74 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
       <div class="mx-mini-club">vs Wolves · GW15</div>
       <div class="mx-mini-min">44' goal</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.8474</span><div class="mx-mini-bar" style="height:28.2%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.8376</span><div class="mx-mini-bar" style="height:61.3%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.4447</span><div class="mx-mini-bar" style="height:14.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.3319</span><div class="mx-mini-bar" style="height:44.4%"></div></div>
       </div>
       <div class="mx-mini-score">2-1 → <b>2-2</b></div>
-      <div class="mx-mini-delta">+0.99020</div>
+      <div class="mx-mini-delta">+0.8872</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Arsenal · GW18</div>
       <div class="mx-mini-min">65' goal</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.004</span><div class="mx-mini-bar" style="height:0.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.04</span><div class="mx-mini-bar" style="height:1.3%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0042</span><div class="mx-mini-bar" style="height:0.1%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0391</span><div class="mx-mini-bar" style="height:1.3%"></div></div>
       </div>
       <div class="mx-mini-score">0-3 → <b>1-3</b></div>
-      <div class="mx-mini-delta">+0.03592</div>
+      <div class="mx-mini-delta">+0.0349</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Everton · GW19</div>
       <div class="mx-mini-min">14' goal</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.7283</span><div class="mx-mini-bar" style="height:57.6%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.4233</span><div class="mx-mini-bar" style="height:80.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.5014</span><div class="mx-mini-bar" style="height:50.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.2848</span><div class="mx-mini-bar" style="height:76.2%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+0.69498</div>
-    </div>
-    <div class="mx-mini">
-      <div class="mx-mini-club">vs Brentford · GW29</div>
-      <div class="mx-mini-min">21' goal</div>
-      <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.8924</span><div class="mx-mini-bar" style="height:29.7%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.5903</span><div class="mx-mini-bar" style="height:53.0%"></div></div>
-      </div>
-      <div class="mx-mini-score">0-1 → <b>1-1</b></div>
-      <div class="mx-mini-delta">+1.0151</div>
+      <div class="mx-mini-delta">+0.7834</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Leicester · GW21</div>
       <div class="mx-mini-min">27' goal</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.818</span><div class="mx-mini-bar" style="height:60.6%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.4193</span><div class="mx-mini-bar" style="height:80.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.3128</span><div class="mx-mini-bar" style="height:43.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.1365</span><div class="mx-mini-bar" style="height:71.2%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+0.60130</div>
+      <div class="mx-mini-delta">+0.8237</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Bournemouth · GW22</div>
       <div class="mx-mini-min">87' goal</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.1108</span><div class="mx-mini-bar" style="height:37.0%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9372</span><div class="mx-mini-bar" style="height:97.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0918</span><div class="mx-mini-bar" style="height:36.4%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9426</span><div class="mx-mini-bar" style="height:98.1%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>1-0</b></div>
-      <div class="mx-mini-delta">+1.82644</div>
+      <div class="mx-mini-delta">+1.8508</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs West Ham · GW26</div>
       <div class="mx-mini-min">69' goal</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9731</span><div class="mx-mini-bar" style="height:99.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9981737</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9665</span><div class="mx-mini-bar" style="height:98.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9975</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
       </div>
       <div class="mx-mini-score">2-0 → <b>3-0</b></div>
-      <div class="mx-mini-delta">+0.02507</div>
+      <div class="mx-mini-delta">+0.0310</div>
+    </div>
+    <div class="mx-mini">
+      <div class="mx-mini-club">vs Brentford · GW29</div>
+      <div class="mx-mini-min">21' goal</div>
+      <div class="mx-mini-bars">
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.7423</span><div class="mx-mini-bar" style="height:24.7%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.4809</span><div class="mx-mini-bar" style="height:49.4%"></div></div>
+      </div>
+      <div class="mx-mini-score">0-1 → <b>1-1</b></div>
+      <div class="mx-mini-delta">+0.7386</div>
     </div>
   </div>
-  <p style="font-size:12px;color:var(--muted)">Values are expected points (xP) immediately before and after each goal. Against Arsenal (0-3 → 1-3), with the result already settled, the swing is close to zero; against Bournemouth (87', 0-0 → 1-0), breaking a late deadlock, it's +1.82644 — one of the largest swings on record. Even across just seven matches, "the same goal tally" clearly hides very different situations.</p>
+  <p style="font-size:12px;color:var(--muted)">Values are expected points (xP) immediately before and after each goal, calculated the same way as the animated goal list below (Premier League model, team strength as of the match). Against Arsenal (0-3 → 1-3), with the result already settled, the swing is close to zero (+0.0349); against Bournemouth (87', 0-0 → 1-0), breaking a late deadlock, it's +1.8508 — one of the largest swings on record. Even across just seven matches, "the same goal tally" clearly hides very different situations.</p>
 
   <h2>Kaoru Mitoma — 10 real goals from 24/25</h2>
   <div class="mx-strip">
@@ -1779,104 +1779,104 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
       <div class="mx-mini-club">vs Everton · GW1</div>
       <div class="mx-mini-min">25'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.408</span><div class="mx-mini-bar" style="height:46.9%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.208</span><div class="mx-mini-bar" style="height:73.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.2699</span><div class="mx-mini-bar" style="height:42.3%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.1319</span><div class="mx-mini-bar" style="height:71.1%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+0.801</div>
+      <div class="mx-mini-delta">+0.8620</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Bournemouth · GW12</div>
-      <div class="mx-mini-min">87'</div>
+      <div class="mx-mini-min">49'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.876</span><div class="mx-mini-bar" style="height:95.9%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.996</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.1316</span><div class="mx-mini-bar" style="height:71.1%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.7299</span><div class="mx-mini-bar" style="height:91.0%"></div></div>
       </div>
       <div class="mx-mini-score">0-1 → <b>0-2</b></div>
-      <div class="mx-mini-delta">+0.120</div>
+      <div class="mx-mini-delta">+0.5983</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Southampton · GW13</div>
       <div class="mx-mini-min">29'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.072</span><div class="mx-mini-bar" style="height:69.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.701</span><div class="mx-mini-bar" style="height:90.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.9475</span><div class="mx-mini-bar" style="height:64.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.6517</span><div class="mx-mini-bar" style="height:88.4%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>1-0</b></div>
-      <div class="mx-mini-delta">+0.629</div>
+      <div class="mx-mini-delta">+0.7042</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Ipswich · GW21</div>
       <div class="mx-mini-min">59'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.469</span><div class="mx-mini-bar" style="height:49.0%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.539</span><div class="mx-mini-bar" style="height:84.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.3543</span><div class="mx-mini-bar" style="height:45.1%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.4950</span><div class="mx-mini-bar" style="height:83.2%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>0-1</b></div>
-      <div class="mx-mini-delta">+1.070</div>
+      <div class="mx-mini-delta">+1.1407</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Man United · GW22</div>
       <div class="mx-mini-min">60'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.136</span><div class="mx-mini-bar" style="height:37.9%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.231</span><div class="mx-mini-bar" style="height:74.4%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.1098</span><div class="mx-mini-bar" style="height:37.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.2825</span><div class="mx-mini-bar" style="height:76.1%"></div></div>
       </div>
       <div class="mx-mini-score">1-1 → <b>1-2</b></div>
-      <div class="mx-mini-delta">+1.095</div>
+      <div class="mx-mini-delta">+1.1727</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Chelsea · GW25</div>
       <div class="mx-mini-min">27'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.822</span><div class="mx-mini-bar" style="height:27.4%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.496</span><div class="mx-mini-bar" style="height:49.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0408</span><div class="mx-mini-bar" style="height:34.7%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.8160</span><div class="mx-mini-bar" style="height:60.5%"></div></div>
       </div>
       <div class="mx-mini-score">0-0 → <b>1-0</b></div>
-      <div class="mx-mini-delta">+0.675</div>
+      <div class="mx-mini-delta">+0.7752</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Southampton · GW26</div>
       <div class="mx-mini-min">71'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.974</span><div class="mx-mini-bar" style="height:99.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.998</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9647</span><div class="mx-mini-bar" style="height:98.8%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">2.9974</span><div class="mx-mini-bar" style="height:99.9%"></div></div>
       </div>
       <div class="mx-mini-score">0-2 → <b>0-3</b></div>
-      <div class="mx-mini-delta">+0.024</div>
+      <div class="mx-mini-delta">+0.0327</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Brentford · GW33</div>
       <div class="mx-mini-min">81'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.010</span><div class="mx-mini-bar" style="height:0.3%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.139</span><div class="mx-mini-bar" style="height:4.6%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0071</span><div class="mx-mini-bar" style="height:0.2%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.1156</span><div class="mx-mini-bar" style="height:3.9%"></div></div>
       </div>
       <div class="mx-mini-score">3-1 → <b>3-2</b></div>
-      <div class="mx-mini-delta">+0.128</div>
+      <div class="mx-mini-delta">+0.1085</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs West Ham · GW34</div>
       <div class="mx-mini-min">89'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.024</span><div class="mx-mini-bar" style="height:0.8%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.031</span><div class="mx-mini-bar" style="height:34.4%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.0205</span><div class="mx-mini-bar" style="height:0.7%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0270</span><div class="mx-mini-bar" style="height:34.2%"></div></div>
       </div>
       <div class="mx-mini-score">1-2 → <b>2-2</b></div>
-      <div class="mx-mini-delta">+1.007</div>
+      <div class="mx-mini-delta">+1.0065</div>
     </div>
     <div class="mx-mini">
       <div class="mx-mini-club">vs Liverpool · GW37</div>
       <div class="mx-mini-min">69'</div>
       <div class="mx-mini-bars">
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.212</span><div class="mx-mini-bar" style="height:7.1%"></div></div>
-        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.931</span><div class="mx-mini-bar" style="height:31.0%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">0.2360</span><div class="mx-mini-bar" style="height:7.9%"></div></div>
+        <div class="mx-mini-bar-col"><span class="mx-mini-bar-val">1.0527</span><div class="mx-mini-bar" style="height:35.1%"></div></div>
       </div>
       <div class="mx-mini-score">1-2 → <b>2-2</b></div>
-      <div class="mx-mini-delta">+0.719</div>
+      <div class="mx-mini-delta">+0.8167</div>
     </div>
   </div>
-  <p style="font-size:12px;color:var(--muted)">Against Brentford (81', 3-1 → 3-2), with the result already largely settled, the swing is a modest +0.128; against Ipswich (59') and Man United (60'), breaking a deadlock or pulling level, swings run around +1.08 — among the largest in this set. The spread is just as wide as in 22/23.</p>
+  <p style="font-size:12px;color:var(--muted)">Against Brentford (81', 3-1 → 3-2), with the result already largely settled, the swing is a modest +0.1085; against Ipswich (59', 0-0 → 0-1) and Man United (60', 1-1 → 1-2), breaking the deadlock was worth +1.1407 and +1.1727 — the largest in this set. The spread is just as wide as in 22/23.</p>
   <div style="text-align:center;margin:26px 0 8px">
     <button type="button" class="cta gold" style="font-size:12.5px;padding:10px 22px" onclick="window.__glShowAll&amp;&amp;window.__glShowAll()">→ See all 23 goals, animated</button>
   </div>
@@ -1888,38 +1888,38 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   <div class="xcmp-viz xcmp-viz-full">
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Minutes played</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">2,608'</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:74.9%"></div></div><span class="xcmp-viz-val">1,953'</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:81.4%"></div></div><span class="xcmp-viz-val">2,122'</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">2,610'</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:81.3%"></div></div><span class="xcmp-viz-val">2,122'</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:74.9%"></div></div><span class="xcmp-viz-val">1,954'</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Total xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:74%"></div></div><span class="xcmp-viz-val">6.7178</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:90.3%"></div></div><span class="xcmp-viz-val">8.2003</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">9.0810</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:68.4%"></div></div><span class="xcmp-viz-val">6.9264</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:85.4%"></div></div><span class="xcmp-viz-val">8.6531</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">10.1301</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / Goal</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:74%"></div></div><span class="xcmp-viz-val">0.6718</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:90.3%"></div></div><span class="xcmp-viz-val">0.8200</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">0.9081</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:68.4%"></div></div><span class="xcmp-viz-val">0.6926</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:85.4%"></div></div><span class="xcmp-viz-val">0.8653</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">1.0130</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:55.4%"></div></div><span class="xcmp-viz-val">0.23173</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:83.1%"></div></div><span class="xcmp-viz-val">0.34796</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">0.41848</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Mitoma</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:51.2%"></div></div><span class="xcmp-viz-val">0.23884</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Welbeck</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:78.7%"></div></div><span class="xcmp-viz-val">0.36700</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">João Pedro</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill c" style="width:100%"></div></div><span class="xcmp-viz-val">0.46659</span></div>
     </div>
   </div>
-  <p style="font-size:12px;color:var(--muted)">Based on xPE Rankings data. All of Mitoma's goals were from open play; 5 of Welbeck's 10 and 1 of João Pedro's 10 were penalties.</p>
+  <p style="font-size:12px;color:var(--muted)">Based on xPE Rankings data. All of Mitoma's goals were from open play; 1 of Welbeck's 10 and 5 of João Pedro's 10 were penalties.</p>
 
-  <h2>Same 10 goals, up to a 23% gap in value</h2>
-  <p>All three scored exactly 10 goals, yet total xPE reads <span class="m-hl">6.7178 for Mitoma, 8.2003 for Welbeck, 9.0810 for João Pedro</span> — João Pedro comes in roughly 35% higher than Mitoma. Since Mitoma also played the most minutes of the three (2,608'), that means: relatively more playing time for relatively lower-value goals. His xPE/90 (0.23173) is the lowest of the trio, barely half of João Pedro's.</p>
-  <p>But the breakdown matters. 5 of Welbeck's 10 goals and 1 of João Pedro's 10 were penalties — penalty kicks are converted at a near-certain rate, and the situation that produces one (an opponent's foul in a dangerous position) is already favorable, making them hard to weigh the same as open-play goals. All 10 of Mitoma's goals came from open play, so the raw numbers likely overstate how much he trails the other two.</p>
+  <h2>Same 10 goals, about a 1.5x gap in value</h2>
+  <p>All three scored exactly 10 goals, yet total xPE reads <span class="m-hl">6.9264 for Mitoma, 8.6531 for Welbeck, 10.1301 for João Pedro</span> — João Pedro comes in roughly 46% higher than Mitoma. Since Mitoma also played the most minutes of the three (2,610'), that means: relatively more playing time for relatively lower-value goals. His xPE/90 (0.23884) is the lowest of the trio, barely half of João Pedro's.</p>
+  <p>But the breakdown matters. 1 of Welbeck's 10 goals and 5 of João Pedro's 10 were penalties — penalty kicks are converted at a near-certain rate, and the situation that produces one (an opponent's foul in a dangerous position) is already favorable, making them hard to weigh the same as open-play goals. João Pedro's five penalties alone account for about half of his total (5.0874). All 10 of Mitoma's goals came from open play, so the raw numbers likely overstate how much he trails the other two.</p>
 
   <h2>Mitoma's own trajectory — 22/23 to 24/25</h2>
-  <p>Back in 22/23 (his debut Premier League season), Mitoma already posted a total xPE of 4.7511 and 0.6787 per goal, with 5 of his 7 goals classified as "goals that changed the match outcome." That pattern held in 24/25: 7 of his 10 goals carry the same tag — meaning the share of decisive goals in his output has stayed roughly constant across two seasons.</p>
-  <p>Meanwhile total xPE moved from 4.7511 to 6.7178 while xPE/goal stayed almost flat (0.6787 → 0.6718): the gain is almost entirely down to more minutes and more goals, not a change in quality. He has scaled up volume without diluting quality.</p>
+  <p>Using the same calculation as the goal lists above, Mitoma posted a total xPE of 5.1496 and 0.7357 per goal back in 22/23 (his debut Premier League season), with 5 of his 7 goals classified as "goals that changed the match outcome." That pattern held in 24/25: 7 of his 10 goals carry the same tag — meaning the share of decisive goals in his output has stayed roughly constant across two seasons.</p>
+  <p>Meanwhile total xPE moved from 5.1496 to 7.2175 while xPE/goal stayed almost flat (0.7357 → 0.7218): the gain is almost entirely down to more minutes and more goals, not a change in quality. He has scaled up volume without diluting quality. This 24/25 total differs from the xPE Rankings figure (6.9264) because the rankings rate teams on full-season home and away records, while the goal lists use each team's record at the time of the match.</p>
 
   <h2>Reading the numbers with care</h2>
   <ul class="m-list">
@@ -1972,7 +1972,7 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   </div>
   <p style="font-size:12px;color:var(--muted)">Genk期は2018/19〜2021/22・2025/26（公式プレーオフ含む）、Reims期は2022/23〜2024/25。得点数・出場時間はGenk期の方が大きいが、xPE/ゴールはReims期が0.8642とGenk期の0.5511を約57%上回る。</p>
   <h2>何が読み取れるか</h2>
-  <p>Genk期（33ゴール・通算xPE 18.186）は絶対量で勝るが、1ゴールあたりの価値ではReims期（13ゴール・通算xPE 11.235）が明確に上回る。xPE≧0.80の「クラッチゴール」はGenk期8本・Reims期4本と数では拮抗する一方、xPE≧1.50の「Game Changer」級はGenk期0本に対しReims期は2本（23/24シーズン、Nantes戦75分・Metz戦79分）を記録しており、少ないゴール数の中でより試合の帰趨を左右する場面で決めていたことが分かる。</p>
+  <p>Genk期（33ゴール・通算xPE 18.186）は絶対量で勝るが、1ゴールあたりの価値ではReims期（13ゴール・通算xPE 11.235）が明確に上回る。xPE≧0.80の「クラッチゴール」は本数ではGenk期8本・Reims期4本だが、ゴールに占める割合ではReims期（13本中4本）がGenk期（33本中8本）を上回る。さらにxPE≧1.50の「Game Changer」級はGenk期0本に対しReims期は2本（23/24シーズンのホームMetz戦79分、22/23シーズンのホームAuxerre戦87分）を記録しており、少ないゴール数の中でより試合の帰趨を左右する場面で決めていたことが分かる。</p>
   <h2>解釈上の注意</h2>
   <ul class="m-list">
     <li>Genk期にはベルギーリーグの公式プレーオフ（Championship / European / Competition Playoffs）を含む。レギュラーシーズンのみの数値とは前提が異なる。</li>
@@ -2012,7 +2012,7 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   </div>
   <p style="font-size:12px;color:var(--muted)">Genk era covers 2018/19–2021/22 and 2025/26 (including official playoffs); Reims era covers 2022/23–2024/25. Goal tally and minutes are both larger in the Genk era, but xPE/goal is 0.8642 in the Reims era versus 0.5511 in the Genk era — about 57% higher.</p>
   <h2>What it shows</h2>
-  <p>The Genk era (33 goals, 18.186 total xPE) leads on raw volume, but the Reims era (13 goals, 11.235 total xPE) is clearly ahead on a per-goal basis. "Clutch" goals (xPE ≥ 0.80) are close in number — 8 in the Genk era versus 4 at Reims — but "Game Changer" goals (xPE ≥ 1.50) are 0 at Genk versus 2 at Reims (both in 2023/24: away at Nantes, 75', and at home to Metz, 79'), suggesting that despite fewer goals, more of his Reims strikes swung the outcome of the match.</p>
+  <p>The Genk era (33 goals, 18.186 total xPE) leads on raw volume, but the Reims era (13 goals, 11.235 total xPE) is clearly ahead on a per-goal basis. "Clutch" goals (xPE ≥ 0.80) number 8 in the Genk era against 4 at Reims, but as a share of goals Reims is higher (4 of 13 vs 8 of 33). "Game Changer" goals (xPE ≥ 1.50) are 0 at Genk versus 2 at Reims (both at home: Metz, 79', in 2023/24 and Auxerre, 87', in 2022/23), suggesting that despite fewer goals, more of his Reims strikes swung the outcome of the match.</p>
   <h2>Interpretive caveats</h2>
   <ul class="m-list">
     <li>The Genk era includes Belgium's official playoffs (Championship / European / Competition Playoffs), so the basis differs from a regular-season-only figure.</li>
@@ -2083,11 +2083,11 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
       meta: 'vs Tottenham 25/26 · @Tottenham Hotspur Stadium · GW20',
       home: 'Tottenham', away: 'Sunderland', xpFor: 'Sunderland',
       teams: [['Tottenham', '1.421', '1.211'], ['Sunderland', '1.053', '0.947']],
-      before: { label: {ja:'80分 1-0', en:"80' 1-0"}, win: 90.7, draw: 8.8, lose: 0.5, xp: 0.1027 },
-      after:  { label: {ja:'80分 1-1（ゴール後）', en:"80' 1-1 (after goal)"}, win: 11.4, draw: 79.4, lose: 9.3, xp: 1.0716 },
-      min: "80'", scoreBefore: '1-0', scoreAfter: '1-1', xpe: '+0.9689', tone: 'big',
-      desc: {ja:'80分時点、Sunderlandの勝ち点期待値はわずか0.103。Brobbeyの同点弾で引き分け確率が8.8%→79.4%へ跳ね上がり、xPは1.0716に。1本のゴールが+0.9689ポイント分の期待値を動かした。',
-             en:"At the 80th minute, Sunderland's expected points were just 0.103. Brobbey's equaliser sent the draw probability from 8.8% to 79.4%, lifting xP to 1.0716. A single goal moved +0.9689 points of expected value."}
+      before: { label: {ja:'80分 1-0', en:"80' 1-0"}, win: 91.6, draw: 8.0, lose: 0.4, xp: 0.0924 },
+      after:  { label: {ja:'80分 1-1（ゴール後）', en:"80' 1-1 (after goal)"}, win: 11.5, draw: 80.0, lose: 8.4, xp: 1.0528 },
+      min: "80'", scoreBefore: '1-0', scoreAfter: '1-1', xpe: '+0.9604', tone: 'big',
+      desc: {ja:'80分時点、Sunderlandの勝ち点期待値はわずか0.092。Brobbeyの同点弾で引き分け確率が8.0%→80.0%へ跳ね上がり、xPは1.0528に。1本のゴールが+0.9604ポイント分の期待値を動かした。（xPEランキングでは+0.9536。ランキングはチームの強さをシーズン通算のホーム・アウェイ別成績で置くため、少し異なる）',
+             en:"At the 80th minute, Sunderland's expected points were just 0.092. Brobbey's equaliser sent the draw probability from 8.0% to 80.0%, lifting xP to 1.0528. A single goal moved +0.9604 points of expected value. (The xPE Rankings show +0.9536, because they rate both teams on full-season home and away records.)"}
     },
     {
       num: '②', title: {ja:'土壇場の決勝点', en:'The stoppage-time winner'}, player: 'Harvey Barnes',
@@ -2690,7 +2690,7 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   </ul>
 
   <div class="m-credit">
-    <strong>Expected Points Gained</strong> — Shion Kurimoto<br>
+    <strong>Expected Points Earned</strong> — Shion Kurimoto<br>
     勝率推定モデル：名城大学 小中研究室「勝敗確率計算機」（ポアソン回帰 + ホームアドバンテージ +0.1405）。欧州6リーグは、同じ式の係数をリーグごとに合わせ直したリーグ別モデル（プレミアリーグはプレミアモデル）。本ページの数値例はすべて同モデルを実装した本サイトのエンジンによるライブ計算。
   </div>
   </div><!--/pane0-->
@@ -2797,7 +2797,7 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   </ul>
 
   <div class="m-credit">
-    <strong>Expected Points Gained</strong> — Shion Kurimoto<br>
+    <strong>Expected Points Earned</strong> — Shion Kurimoto<br>
     Win-probability model: Konaka Lab, Meijo University (Poisson regression + home advantage +0.1405). Six European leagues: league-specific models, same formula with coefficients refitted per league (Premier League: the Premier model). All numeric examples on this page are computed live by this site's implementation of the same model.
   </div>
   </div><!--/pane0-->
@@ -2831,7 +2831,7 @@ document.addEventListener('click', function (e) {
       <button class="go-page" data-page="method" data-i18n="navMethod2">メソッド</button>
       <button class="go-page" data-page="about" data-i18n="navAbout">About</button>
     </div>
-    <div class="ft-credit" data-i18n="ftCredit">Expected Points Gained — Shion Kurimoto</div>
+    <div class="ft-credit" data-i18n="ftCredit">Expected Points Earned — Shion Kurimoto</div>
   </div>
 </footer>
 
@@ -2929,10 +2929,10 @@ const T={
   ctaDash:'ランキングを見る',ctaMethod:'メソッドを読む',ctaExamples:'具体例を見る',navExamples:'具体例',
   heroSub1:'格上相手の試合終盤にチームを救う決勝点、それと格下相手のダメ押し点。同じ「1G」だとしても、チームにもたらす価値はまるで違います。しかし、シーズンを終えてチーム得点ランキングを見た時、それら2つのゴールはどちらも「1G」としてしか換算されません。リーグ戦におけるゴールの価値は一律ではない。',
   heroSub2:'xPEは、ゴールの価値はそれを決めるシチュエーションに大きく左右されるという前提に立ち、「1G」の価値を再評価します。',
-  xcSectionLabel:'具体例',xcReplayBtn:'▶ もう一度再生',xcMinA:'75分',xcMinB:'89分',xcFlash:'⚽ ゴール！',xcGaugeUnit:'勝ち点期待値',
+  xcSectionLabel:'具体例',xcReplayBtn:'▶ もう一度再生',xcMinA:'75分',xcMinB:'75分',xcFlash:'⚽ ゴール！',xcGaugeUnit:'勝ち点期待値',
   xcLabelAHtml:'場面A — <b>先制点</b>',xcLabelBHtml:'場面B — <b>ダメ押し点</b>',
   xcCaptionAHtml:'0-0の均衡を破るゴールは、勝ち点期待値を大きく押し上げる。<span class="xc-sublabel">チームの状況を<u>変化させる</u>ゴール</span>',
-  xcCaptionBHtml:'すでに勝敗が決まった試合の1点は、ほとんど何も動かさない。<span class="xc-sublabel">チームの状況を<u>変化させない</u>ゴール</span>',
+  xcCaptionBHtml:'勝敗がほぼ決まった試合の1点は、ほとんど何も動かさない。<span class="xc-sublabel">チームの状況を<u>変化させない</u>ゴール</span>',
   xpeSynthHtml:'同じ「1G」でも、<b>試合の文脈</b>によって価値はまるで異なる。<br>xPEは、その違いを<b>勝ち点</b>という共通のものさしで測ります。',
   xcWinratePrefix:'勝率 ',
   hsScorers2:'得点者',hsGoals2:'ゴール',hstMatches:'再現可能な試合',hstLeagues:'対応リーグ',
@@ -2943,7 +2943,7 @@ const T={
   fcGo:'開く →',fcGo2:'開く →',fcGo3:'開く →',fcGo4:'開く →',
   navHome2:'ホーム',navDash2:'xPEランキング',navCalc2:'勝率計算機',navMatch2:'試合ビュー',navMethod2:'メソッド',
   ftTag:'ゴールの勝ち点期待値 (xPE) で「クラッチ」を定量化する分析プラットフォーム',
-  ftCredit:'Expected Points Gained — Shion Kurimoto',
+  ftCredit:'Expected Points Earned — Shion Kurimoto',
   tabRank:'ランキング',tabCmp:'比較',tabDetail:'選手詳細',
   searchPh:'選手名で検索…',sortLbl:'並び替え:',allLeagues:'全リーグ',seasonLbl:'シーズン:',leagueLbl:'リーグ:',
   exBadge:'⚽ 具体例',exH1Html:'<span>具体例</span> — 実際のゴールと長期データで見る<span class="h-em">xPE</span>',
@@ -3020,10 +3020,10 @@ const T={
   ctaDash:'View Ranking',ctaMethod:'Read method',ctaExamples:'View examples',navExamples:'Examples',
   heroSub1:'A late winner that rescues a team against a stronger opponent, and an insurance goal that extends an already-settled lead against a weaker one. Even the same "1 goal" carries very different value for the team. But once the season ends and you look at the goalscoring charts, both goals count as just "1G" — a league goal\'s value is not uniform.',
   heroSub2:'xPE starts from the premise that a goal\'s value depends heavily on the situation that produced it, and re-evaluates the worth of that "1 goal."',
-  xcSectionLabel:'Example',xcReplayBtn:'▶ Play Again',xcMinA:"75'",xcMinB:"89'",xcFlash:'⚽ Goal!',xcGaugeUnit:'Expected Points',
+  xcSectionLabel:'Example',xcReplayBtn:'▶ Play Again',xcMinA:"75'",xcMinB:"75'",xcFlash:'⚽ Goal!',xcGaugeUnit:'Expected Points',
   xcLabelAHtml:'Scene A — <b>The opener</b>',xcLabelBHtml:'Scene B — <b>The extender</b>',
   xcCaptionAHtml:"A goal that breaks a 0-0 deadlock lifts expected points sharply.<span class=\"xc-sublabel\">A goal that <u>changes</u> the state of the match</span>",
-  xcCaptionBHtml:"A goal in an already-decided match moves almost nothing.<span class=\"xc-sublabel\">A goal that <u>doesn't change</u> the state of the match</span>",
+  xcCaptionBHtml:"A goal in a match that is all but decided moves almost nothing.<span class=\"xc-sublabel\">A goal that <u>doesn't change</u> the state of the match</span>",
   xpeSynthHtml:'Even the same "1G" carries markedly different value depending on <b>match context</b>.<br>xPE measures that difference on the common scale of <b>expected points</b>.',
   xcWinratePrefix:'Win ',
   hsScorers2:'Scorers',hsGoals2:'Goals',hstMatches:'Replayable matches',hstLeagues:'Leagues covered',
@@ -3034,7 +3034,7 @@ const T={
   fcGo:'Open →',fcGo2:'Open →',fcGo3:'Open →',fcGo4:'Open →',
   navHome2:'Home',navDash2:'xPE Dashboard',navCalc2:'Win Probability',navMatch2:'Match View',navMethod2:'Method',
   ftTag:'An analytics platform that quantifies clutch performance through Expected Points Earned per goal.',
-  ftCredit:'Expected Points Gained — Shion Kurimoto',
+  ftCredit:'Expected Points Earned — Shion Kurimoto',
   tabRank:'Rankings',tabCmp:'Compare',tabDetail:'Player Detail',
   searchPh:'Search players…',sortLbl:'Sort by:',allLeagues:'All Leagues',seasonLbl:'Season:',leagueLbl:'League:',
   exBadge:'⚽ Concrete Examples',exH1Html:'<span>Concrete Examples</span> — <span class="h-em">xPE</span> through real goals and season-long data',
@@ -4104,8 +4104,8 @@ const M_EX=[
     [{ja:'試合前 0-0',en:'Kick-off 0-0'},'43.4%','29.2%','27.4%','1.1133'],
     [{ja:'80分 1-0',en:"80' 1-0"},'91.6%','8.0%','0.4%','0.0924'],
     [{ja:'80分 1-1（ゴール後）',en:"80' 1-1 (after goal)"},'11.5%','80.0%','8.4%','1.0528']],
-  desc:{ja:'80分時点、Sunderlandの勝ち点期待値はわずか0.092。Brobbeyの同点弾で引き分け確率が8.0%→80.0%へ跳ね上がり、xPは1.0528に。1本のゴールが+0.9604ポイント分の期待値を動かした。',
-        en:"At 80 minutes Sunderland's xP was just 0.092. Brobbey's equaliser lifted the draw probability from 8.0% to 80.0%, moving xP to 1.0528 — a +0.9604 swing from one goal."},
+  desc:{ja:'80分時点、Sunderlandの勝ち点期待値はわずか0.092。Brobbeyの同点弾で引き分け確率が8.0%→80.0%へ跳ね上がり、xPは1.0528に。1本のゴールが+0.9604ポイント分の期待値を動かした。（xPEランキングでは+0.9536。ランキングはチームの強さをシーズン通算のホーム・アウェイ別成績で置くため、少し異なる）',
+        en:"At 80 minutes Sunderland's xP was just 0.092. Brobbey's equaliser lifted the draw probability from 8.0% to 80.0%, moving xP to 1.0528 — a +0.9604 swing from one goal. (The xPE Rankings show +0.9536, because they rate both teams on full-season home and away records.)"},
   viz:{hgf:1.421,hga:1.211,agf:1.053,aga:0.947,rem:10,hs:1,as:0,side:'A'},
   preset:{lg:'PL',hgf:1.421,hga:1.211,agf:1.053,aga:0.947,hs:1,as:0,rem:10,hn:'Tottenham',an:'Sunderland'}},
  {t:{ja:'② 土壇場の決勝点 — Harvey Barnes',en:'② A stoppage-time winner — Harvey Barnes'},
